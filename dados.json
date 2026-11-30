@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T12:53:50.000Z",
+ "atualizado_em": "2026-11-30T13:46:29.804Z",
  "semana": "23/11 a 27/11/2026",
  "titulo": "Recomendação semanal – Renda Fixa",
  "contato": {
@@ -110,7 +110,7 @@
    "categoria": "Título bancário – liquidez diária",
    "itens": [
     {
-     "nome": "CDB XP - 22/11/2028",
+     "nome": "CDB XP - 29/11/2028",
      "taxa": "100% CDI",
      "detalhe": "Rating AAA (S&P)"
     }
@@ -120,8 +120,8 @@
    "categoria": "Título bancário pós-fixado – sem liquidez (a partir de 2 anos)",
    "itens": [
     {
-     "nome": "LCA ORIGINAL - NOV/2029",
-     "taxa": "106,12% CDI (Gross-Up)",
+     "nome": "LCA ORIGINAL - DEZ/2029",
+     "taxa": "106,29% CDI (Gross-Up)",
      "detalhe": "Rating A (S&P)"
     }
    ]
@@ -130,9 +130,9 @@
    "categoria": "Título bancário prefixado – sem liquidez (a partir de 2 anos)",
    "itens": [
     {
-     "nome": "LCA BANCO BV S/A - MAI/2029",
-     "taxa": "15,87% (Gross-Up)",
-     "detalhe": "Rating AAA (S&P)"
+     "nome": "CDB ORIGINAL - NOV/2029",
+     "taxa": "14,49%",
+     "detalhe": "Rating A (S&P)"
     }
    ]
   },
@@ -141,7 +141,7 @@
    "itens": [
     {
      "nome": "CDB BS2 - NOV/2028",
-     "taxa": "IPCA + 8,00%",
+     "taxa": "IPCA + 7,60%",
      "detalhe": "Rating A (Moody's)"
     }
    ]
@@ -151,12 +151,12 @@
    "itens": [
     {
      "nome": "Natura - 03/05/2028",
-     "taxa": "9,50% em dólar",
+     "taxa": "9,43% em dólar",
      "detalhe": "Ba2 / BB (Moodys)"
     },
     {
      "nome": "Brazil Sovereign - 18/03/2031",
-     "taxa": "5,70% em dólar",
+     "taxa": "5,19% em dólar",
      "detalhe": "BB (S&P)"
     }
    ]
@@ -166,17 +166,17 @@
    "itens": [
     {
      "nome": "LTN 2032",
-     "taxa": "15,64%",
+     "taxa": "14,09%",
      "detalhe": ""
     },
     {
      "nome": "NTN-B 2040",
-     "taxa": "IPCA + 7,57%",
+     "taxa": "IPCA + 7,20%",
      "detalhe": ""
     },
     {
      "nome": "NTN-B 2050",
-     "taxa": "IPCA + 7,55%",
+     "taxa": "IPCA + 7,19%",
      "detalhe": ""
     }
    ]
