@@ -109,7 +109,7 @@ a.btn{text-decoration:none}
  <button class="tile" data-go="atalhos"><span class="tag">2</span><b>Atalhos de atendimento</b><span>Mensagens prontas para WhatsApp: senha, cartão, troca de assessor, endereço…</span></button>
  <button class="tile" data-go="links"><span class="tag">3</span><b>Link personalizado de abertura de conta</b><span>O link de cadastro na XP já com o seu código de assessor.</span></button>
  <button class="tile" data-go="curadoria"><span class="tag">4</span><b>Curadoria de produtos</b><span>Renda fixa, fundos, previdência e renda variável recomendados pelo escritório.</span></button>
- <button class="tile" data-go="kit"><span class="tag">5</span><b>Kit do Assessor</b><span>Sua assinatura de e-mail, cartão de visita, cartão digital e contato para WhatsApp.</span></button>
+ <button class="tile" data-go="kit"><span class="tag">5</span><b>Kit do Assessor</b><span>Sua assinatura de e-mail, cartão de visita, cartão digital, apresentação institucional e contato para WhatsApp.</span></button>
  <button class="tile" data-go="simuladores"><span class="tag">6</span><b>Simuladores</b><span>Previdência (PGBL) e Tesouro Direto, para usar com o cliente.</span></button>
 </div>
 </section>
@@ -606,7 +606,7 @@ const kit=async()=>{
  if(!el.dataset.ok){el.dataset.ok=1;
   el.innerHTML=`<h1>Kit do Assessor</h1><p class="lead">Seu material pessoal: assinatura de e-mail, cartão de visita para impressão, cartão digital e o contato para mandar no WhatsApp.</p><div class="box"><div class="f" style="margin:0"><label for="kta">Assessor</label>${assSel('kta')}</div></div><div id="kto"></div>`;
   $('kta').addEventListener('change',e=>{setAss(e.target.value);kit()});
-  el.addEventListener('click',e=>{const s=e.target.closest('[data-sig]');if(s){sigCopy(+s.dataset.sig,s);return}const d=e.target.closest('[data-f]');if(d)kitSave(d)});
+  el.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(c){navigator.clipboard.writeText(c.dataset.copy).then(()=>{c.textContent='Link copiado!';c.classList.add('ok')},()=>{c.textContent='Não deu para copiar aqui'}).finally(()=>setTimeout(()=>{c.textContent='Copiar link';c.classList.remove('ok')},2500));return}const s=e.target.closest('[data-sig]');if(s){sigCopy(+s.dataset.sig,s);return}const d=e.target.closest('[data-f]');if(d)kitSave(d)});
  }
  $('kta').value=getAss()||'';
  const v=$('kta').value,o=$('kto');
@@ -622,6 +622,8 @@ const kit=async()=>{
   <div class="actions"><button class="btn" type="button" data-f="kit/impressao/${s}.pdf" data-fn="Cartao de Visitas - ${esc(nm)}.pdf">Baixar PDF</button></div></div>
  <div class="box"><h3>Cartão digital</h3><img src="kit/digital/${s}.png" alt="Cartão digital de ${esc(nm)}" style="width:100%;max-width:240px;border-radius:10px;box-shadow:0 8px 24px rgba(20,20,60,.12)"><p class="fine" style="margin-top:8px">Imagem com QR Code: o cliente aponta a câmera e salva seu contato. Boa para mandar no WhatsApp ou mostrar na tela.</p>
   <div class="actions"><button class="btn" type="button" data-f="kit/digital/${s}.png" data-fn="Cartao digital - ${esc(nm)}.png">Baixar imagem</button></div></div>
+ <div class="box"><h3>Apresentação institucional</h3><p style="margin:0 0 8px">Os 15 slides da Vulture, com botão para baixar em PDF. Mande o link para clientes e prospects por WhatsApp ou e-mail: <b>vulturecapital.com.br/apresentacao</b></p>
+  <div class="actions"><button class="btn" type="button" data-copy="https://www.vulturecapital.com.br/apresentacao">Copiar link</button><a class="btn" href="https://www.vulturecapital.com.br/apresentacao" target="_blank" rel="noopener">Abrir</a></div></div>
  <div class="box"><h3>Contato para WhatsApp (arquivo .vcf)</h3><p style="margin:0 0 8px">É o arquivo de contato: você manda no WhatsApp e o cliente toca em <b>Salvar contato</b>.</p>
   <ol style="margin:0 0 4px;padding-left:20px"><li>Abra a pasta no Google Drive e entre em <b>3 Contatos</b></li><li>Toque no arquivo com o seu nome</li><li>Toque em ⋮ > <b>Enviar uma cópia</b> (ou Compartilhar) > WhatsApp</li></ol>
   <div class="actions"><a class="btn" href="${DRIVE}" target="_blank" rel="noopener">Abrir pasta de contatos</a></div></div>`;
