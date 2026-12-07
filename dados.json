@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T12:37:17.000Z",
+ "atualizado_em": "2026-12-07T13:58:53.691Z",
  "semana": "30/11 a 04/12/2026",
  "titulo": "Recomendação semanal – Renda Fixa",
  "contato": {
@@ -110,7 +110,7 @@
    "categoria": "Título bancário – liquidez diária",
    "itens": [
     {
-     "nome": "CDB XP - 29/11/2028",
+     "nome": "CDB XP - 06/12/2028",
      "taxa": "100% CDI",
      "detalhe": "Rating AAA (S&P)"
     }
@@ -120,8 +120,8 @@
    "categoria": "Título bancário pós-fixado – sem liquidez (a partir de 2 anos)",
    "itens": [
     {
-     "nome": "LCA ORIGINAL - DEZ/2029",
-     "taxa": "106,29% CDI (Gross-Up)",
+     "nome": "CDB ORIGINAL - DEZ/2029",
+     "taxa": "106,00% CDI",
      "detalhe": "Rating A (S&P)"
     }
    ]
@@ -130,9 +130,9 @@
    "categoria": "Título bancário prefixado – sem liquidez (a partir de 2 anos)",
    "itens": [
     {
-     "nome": "CDB ORIGINAL - NOV/2029",
-     "taxa": "14,49%",
-     "detalhe": "Rating A (S&P)"
+     "nome": "CDB PINE - DEZ/2029",
+     "taxa": "14,90%",
+     "detalhe": "Rating A+ (S&P)"
     }
    ]
   },
@@ -140,9 +140,9 @@
    "categoria": "Título bancário inflação + taxa – sem liquidez (a partir de 2 anos)",
    "itens": [
     {
-     "nome": "CDB BS2 - NOV/2028",
-     "taxa": "IPCA + 7,60%",
-     "detalhe": "Rating A (Moody's)"
+     "nome": "CDB PINE - DEZ/2029",
+     "taxa": "IPCA + 7,90%",
+     "detalhe": "Rating A+ (S&P)"
     }
    ]
   },
@@ -151,12 +151,12 @@
    "itens": [
     {
      "nome": "Natura - 03/05/2028",
-     "taxa": "9,43% em dólar",
+     "taxa": "9,44% em dólar",
      "detalhe": "Ba2 / BB (Moodys)"
     },
     {
-     "nome": "Brazil Sovereign - 18/03/2031",
-     "taxa": "5,19% em dólar",
+     "nome": "Brazil Sovereign - 06/11/2030",
+     "taxa": "5,36% em dólar",
      "detalhe": "BB (S&P)"
     }
    ]
@@ -166,17 +166,22 @@
    "itens": [
     {
      "nome": "LTN 2032",
-     "taxa": "14,09%",
+     "taxa": "14,47%",
+     "detalhe": ""
+    },
+    {
+     "nome": "NTN-B 2032",
+     "taxa": "IPCA + 7,53%",
      "detalhe": ""
     },
     {
      "nome": "NTN-B 2040",
-     "taxa": "IPCA + 7,20%",
+     "taxa": "IPCA + 7,23%",
      "detalhe": ""
     },
     {
      "nome": "NTN-B 2050",
-     "taxa": "IPCA + 7,19%",
+     "taxa": "IPCA + 7,20%",
      "detalhe": ""
     }
    ]
