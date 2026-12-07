@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-06T22:00:34.000Z",
+ "atualizado_em": "2026-12-07T12:37:17.000Z",
  "semana": "30/11 a 04/12/2026",
  "titulo": "Recomendação semanal – Renda Fixa",
  "contato": {
@@ -43,11 +43,11 @@
    "direcao": "down"
   },
   {
-   "rotulo": "Selic fim de 2027 (Focus)",
-   "valor": "13,00%",
-   "detalhe": "Focus de 30/11; novo boletim sai em 07/12",
-   "variacao": "estável",
-   "direcao": "="
+   "rotulo": "IPCA 2027 (Focus)",
+   "valor": "5,32%",
+   "detalhe": "Focus de 07/12; era 5,19% uma semana antes",
+   "variacao": "+0,13 p.p.",
+   "direcao": "up"
   }
  ],
  "alocacao": {
@@ -182,15 +182,15 @@
    ]
   }
  ],
- "comentario": "*Comentário:*\n\nNessa semana, seguimos indicando uma carteira diversificada entre títulos pós-fixados, prefixados e atrelados à inflação, com atenção à qualidade dos emissores.\n\nO mercado local devolveu parte do alívio da semana anterior. As dúvidas sobre o alcance das medidas de contenção de despesas continuaram, e o anúncio do novo pacote ficou para esta semana. O dólar subiu 2,8% e os juros futuros voltaram a subir, principalmente nos prazos mais longos. Na atividade, o PIB do 3º trimestre caiu 0,4% em relação ao 2º, abaixo do esperado. A Selic segue em 13,75%, e o Copom se reúne nesta semana (8 e 9/12). O CDI deve seguir alto por bastante tempo, e os pós-fixados continuam como base da carteira e da reserva de liquidez.\n\n*Onde vemos oportunidade:*\n\n▪️ *Prefixados de até 3 anos:* a taxa voltou para perto de 14,2% ao ano, com inflação implícita de 6,23% ao ano nos próximos 3 anos, acima das projeções do Focus (5,19% em 2027 e 4,00% em 2028). Se a inflação média ficar abaixo de 6,23% ao ano, o prefixado rende mais que o título atrelado à inflação de mesmo prazo. A taxa fica cerca de 2 pontos percentuais acima do CDI médio estimado pela trajetória do Focus (perto de 12,2% no período).\n\n▪️ *IPCA+ de 2 a 5 anos:* o juro real ficou perto de IPCA + 7,5%, patamar historicamente alto, e segue protegendo a carteira caso a inflação surpreenda para cima. O IPCA+ rende mais que o prefixado se a inflação média passar de 6,23% ao ano.\n\n▪️ *Títulos longos (acima de 5 anos):* foram os que mais subiram de taxa na semana, depois da forte queda da semana anterior. Seguem apenas como posição tática, em parcelas, para quem aceita a oscilação de preço.\n\n▪️ *Crédito privado:* seguimos seletivos: emissores de primeira linha e CDBs dentro da cobertura do FGC.\n\n*Sugestão de alocação (perfil moderado):* Pós-fixado 40% | Prefixado até 3 anos 20% | IPCA+ de 2 a 5 anos 25% | Longos (tático) 5% | Renda fixa internacional em dólar 10%.\n\nNos títulos sem liquidez diária, recomendo alocar um baixo percentual do seu patrimônio em cada emissor. No crédito privado, respeitar o limite de até 2,00% do seu patrimônio total e nos CDBs, respeitar o limite do FGC (R$ 250 mil) por emissor.\n\nCaso queiram revisar a carteira ou montar uma alocação tática, estou à disposição para conversar.",
- "resumo": "*Resumo do mercado:*\n\nObservando a curva de juros futuros e a inflação implícita da ANBIMA (prazo de 3 anos), o mercado precifica um CDI médio em torno de 14,18% a.a. e inflação na faixa de 6,23% a.a. Na semana anterior, eram 13,92% e 6,04%.\n\n*Juros:* a curva subiu em todos os prazos, com mais força nos longos (1 ano: +0,08 p.p.; 3 anos: +0,26 p.p.; 5 anos: +0,34 p.p.; 10 anos: +0,32 p.p.), devolvendo parte da forte queda da semana anterior. Nos contratos futuros, o DI jan/31 subiu 0,27 p.p. e o jan/36, 0,24 p.p. O juro real de 3 anos subiu levemente, para IPCA + 7,48%.\n\n*Fiscal e atividade:* as dúvidas sobre o alcance das medidas de contenção de despesas continuaram, e a expectativa de anúncio do novo pacote passou para esta semana. O dólar subiu 2,8% frente ao real. O PIB do 3º trimestre recuou 0,4% em relação ao 2º, abaixo da projeção da XP (-0,2%), com queda em serviços e investimentos. Com as revisões da série histórica, a XP elevou a projeção de crescimento de 2026 de 1,5% para 1,7% e manteve 0,3% para 2027.\n\n*Bolsa:* o Ibovespa caiu 3,6% na semana, aos 170.312 pontos (em dólares, -6,1%). Construtoras, varejistas, locadoras e grandes bancos pesaram sobre o índice, enquanto exportadoras como Embraer e Vale resistiram melhor. Os estrangeiros retiraram R$ 2,4 bilhões da bolsa na semana (até quarta-feira).\n\n*Exterior:* as bolsas americanas ficaram perto da estabilidade (S&P 500 0,0%; Nasdaq +0,6%; Dow Jones 0,0%), com a recuperação das ações ligadas à inteligência artificial; na Ásia, o Kospi subiu 6,6% e o Nikkei, 2,1%. Dados de atividade fortes levaram o título de 10 anos dos EUA de volta acima de 5% no meio da semana, mas o payroll negativo de sexta-feira aliviou os juros. O Brent caiu 1,1%, para US$ 91,6 o barril, ainda volátil com novos ataques a petroleiros no Estreito de Ormuz.\n\n*Agenda da semana:* no Brasil, reunião do Copom (8 e 9/12) e o esperado anúncio do pacote de contenção de despesas. Nos EUA, reunião do Fed, com o mercado precificando alta de juros.",
+ "comentario": "*Comentário:*\n\nNessa semana, seguimos indicando uma carteira diversificada entre títulos pós-fixados, prefixados e atrelados à inflação, com atenção à qualidade dos emissores.\n\nO mercado local devolveu parte do alívio da semana anterior. As dúvidas sobre o alcance das medidas de contenção de despesas continuaram, e o anúncio do novo pacote ficou para esta semana. O dólar subiu 2,8% e os juros futuros voltaram a subir, principalmente nos prazos mais longos. Na atividade, o PIB do 3º trimestre caiu 0,4% em relação ao 2º, abaixo do esperado. A Selic segue em 13,75%, e o Copom se reúne nesta semana (8 e 9/12). No Focus desta segunda-feira, a Selic esperada para o fim de 2027 seguiu em 13,00%, enquanto o IPCA de 2027 subiu de 5,19% para 5,32% e o PIB de 2027 caiu de 0,90% para 0,71%. O CDI deve seguir alto por bastante tempo, e os pós-fixados continuam como base da carteira e da reserva de liquidez.\n\n*Onde vemos oportunidade:*\n\n▪️ *Prefixados de até 3 anos:* a taxa voltou para perto de 14,2% ao ano, com inflação implícita de 6,23% ao ano nos próximos 3 anos, acima das projeções do Focus (5,32% em 2027 e 4,02% em 2028). Se a inflação média ficar abaixo de 6,23% ao ano, o prefixado rende mais que o título atrelado à inflação de mesmo prazo. A taxa fica cerca de 2 pontos percentuais acima do CDI médio estimado pela trajetória do Focus (perto de 12% no período).\n\n▪️ *IPCA+ de 2 a 5 anos:* o juro real ficou perto de IPCA + 7,5%, patamar historicamente alto, e segue protegendo a carteira caso a inflação surpreenda para cima. O IPCA+ rende mais que o prefixado se a inflação média passar de 6,23% ao ano.\n\n▪️ *Títulos longos (acima de 5 anos):* os prefixados longos foram os que mais subiram de taxa na semana, depois da forte queda da semana anterior, enquanto a curva dos títulos de inflação ficou mais estável. Seguem apenas como posição tática, em parcelas, para quem aceita a oscilação de preço.\n\n▪️ *Crédito privado:* os spreads recuaram na semana (isentos de 1,23 para 1,20 p.p. e debêntures CDI+ de 1,74% para 1,62%), e o IDA-IPCA rendeu mais que o IDA-DI. Seguimos seletivos: emissores de primeira linha e CDBs dentro da cobertura do FGC.\n\n*Sugestão de alocação (perfil moderado):* Pós-fixado 40% | Prefixado até 3 anos 20% | IPCA+ de 2 a 5 anos 25% | Longos (tático) 5% | Renda fixa internacional em dólar 10%.\n\nNos títulos sem liquidez diária, recomendo alocar um baixo percentual do seu patrimônio em cada emissor. No crédito privado, respeitar o limite de até 2,00% do seu patrimônio total e nos CDBs, respeitar o limite do FGC (R$ 250 mil) por emissor.\n\nCaso queiram revisar a carteira ou montar uma alocação tática, estou à disposição para conversar.",
+ "resumo": "*Resumo do mercado:*\n\nObservando a curva de juros futuros e a inflação implícita da ANBIMA (prazo de 3 anos), o mercado precifica um CDI médio em torno de 14,18% a.a. e inflação na faixa de 6,23% a.a. Na semana anterior, eram 13,92% e 6,04%.\n\n*Juros:* a curva subiu em todos os prazos, com mais força nos longos (1 ano: +0,08 p.p.; 3 anos: +0,26 p.p.; 5 anos: +0,34 p.p.; 10 anos: +0,32 p.p.), devolvendo parte da forte queda da semana anterior. Nos contratos futuros, o DI jan/31 subiu 0,27 p.p. e o jan/36, 0,24 p.p. A curva dos títulos de inflação ficou mais estável, com o juro real de 3 anos em IPCA + 7,48% (+0,05 p.p.). Mesmo assim, a renda fixa teve semana positiva, com destaque para os títulos de inflação mais longos (IMA-B 5+), seguidos pelos prefixados. No crédito privado, os índices de debêntures subiram, com o IDA-IPCA à frente do IDA-DI, e os spreads recuaram: isentos de 1,23 para 1,20 p.p. e debêntures CDI+ de 1,74% para 1,62%.\n\n*Fiscal e atividade:* as dúvidas sobre o alcance das medidas de contenção de despesas continuaram, e a expectativa de anúncio do novo pacote passou para esta semana. O dólar subiu 2,8% frente ao real. O PIB do 3º trimestre recuou 0,4% em relação ao 2º, abaixo da projeção da XP (-0,2%), com queda em serviços e investimentos. Com as revisões da série histórica, a XP elevou a projeção de crescimento de 2026 de 1,5% para 1,7% e manteve 0,3% para 2027.\n\n*Focus:* no boletim desta segunda-feira, a Selic esperada para o fim de 2027 seguiu em 13,00% e a de 2028 voltou de 11,25% para 11,00%. O IPCA de 2027 subiu de 5,19% para 5,32%, o PIB de 2027 caiu de 0,90% para 0,71% e o dólar esperado para o fim de 2026 ficou em R$ 5,60. A mediana por reunião mantém a Selic em 13,75% até a 4ª reunião do Copom de 2027.\n\n*Bolsa:* o Ibovespa caiu 3,6% na semana, aos 170.312 pontos (em dólares, -6,1%). Construtoras, varejistas, locadoras e grandes bancos pesaram sobre o índice, enquanto exportadoras como Embraer e Vale resistiram melhor. Os estrangeiros retiraram R$ 2,4 bilhões da bolsa na semana (até quarta-feira).\n\n*Exterior:* as bolsas americanas ficaram perto da estabilidade (S&P 500 0,0%; Nasdaq +0,6%; Dow Jones 0,0%), com a recuperação das ações ligadas à inteligência artificial; na Ásia, o Kospi subiu 6,6% e o Nikkei, 2,1%. Dados de atividade fortes levaram o título de 10 anos dos EUA de volta acima de 5% no meio da semana, mas o payroll negativo de sexta-feira aliviou os juros. O Brent caiu 1,1%, para US$ 91,6 o barril, ainda volátil com novos ataques a petroleiros no Estreito de Ormuz.\n\n*Agenda da semana:* no Brasil, reunião do Copom (8 e 9/12), IPCA de novembro, varejo e serviços de outubro, IBC-Br e o esperado anúncio do pacote de contenção de despesas. Nos EUA, decisão do Fed, com alta de 0,25 p.p. esperada, e a inflação ao consumidor (CPI) de novembro.",
  "focus": {
-  "data": "30/11/2026",
+  "data": "07/12/2026",
   "linhas": [
    [
     "Selic",
     2026,
-    13.5,
+    13.75,
     13.75,
     13.75
    ],
@@ -205,46 +205,46 @@
     "Selic",
     2028,
     11,
-    11,
-    11.25
+    11.25,
+    11
    ],
    [
     "IPCA",
     2026,
     5.22,
-    5.15,
-    5.17
+    5.17,
+    5.18
    ],
    [
     "IPCA",
     2027,
-    4.76,
-    5.12,
-    5.19
+    4.9,
+    5.19,
+    5.32
    ],
    [
     "IPCA",
     2028,
     4,
     4,
-    4
+    4.02
    ],
    [
     "PIB",
     2026,
-    1.76,
+    1.75,
     1.7,
     1.7
    ],
    [
     "PIB",
     2027,
-    1.2,
-    1,
-    0.9
+    1.15,
+    0.9,
+    0.71
    ]
   ]
  },
- "fontes": "ANBIMA (ETTJ 04/12/2026), Banco Central – Boletim Focus (30/11/2026), IBGE (PIB do 3º trimestre), XP Research (resumo semanal da Bolsa, 04/12).",
+ "fontes": "ANBIMA (ETTJ 04/12/2026), Banco Central – Boletim Focus (07/12/2026), IBGE (PIB do 3º trimestre), XP Research (A Semana na Renda Fixa e resumo semanal da Bolsa, 30/11 a 04/12).",
  "aviso": "Material informativo, de caráter geral, elaborado pela Vulture Capital, assessoria de investimentos credenciada à XP Investimentos. Não constitui oferta, nem recomendação individual: antes de investir, verifique a adequação ao seu perfil (suitability) com o seu assessor. Taxas indicativas, sujeitas a alteração e à disponibilidade. Rentabilidade passada não é garantia de rentabilidade futura. Investimentos em renda fixa não contam com garantia do FGC, exceto CDBs, LCIs e LCAs nos limites legais."
 }

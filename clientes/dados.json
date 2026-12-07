@@ -1,6 +1,6 @@
 {
  "semana": "30/11 a 04/12/2026",
- "atualizado_em": "2026-12-06T22:00:34.000Z",
+ "atualizado_em": "2026-12-07T12:37:17.000Z",
  "indicadores": [
   {
    "rotulo": "Selic",
@@ -38,11 +38,11 @@
    "direcao": "="
   },
   {
-   "rotulo": "Selic fim de 2027 (Focus)",
-   "valor": "13,00%",
-   "detalhe": "Mediana de 30/11/2026",
-   "variacao": "estável",
-   "direcao": "="
+   "rotulo": "IPCA 2027 (Focus)",
+   "valor": "5,32%",
+   "detalhe": "Mediana de 07/12; era 5,19% uma semana antes",
+   "variacao": "+0,13 p.p.",
+   "direcao": "up"
   }
  ],
  "curva": {
@@ -92,12 +92,12 @@
   ]
  },
  "focus": {
-  "data": "30/11/2026",
+  "data": "07/12/2026",
   "linhas": [
    [
     "Selic",
     2026,
-    13.5,
+    13.75,
     13.75,
     13.75
    ],
@@ -112,47 +112,51 @@
     "Selic",
     2028,
     11,
-    11,
-    11.25
+    11.25,
+    11
    ],
    [
     "IPCA",
     2026,
     5.22,
-    5.15,
-    5.17
+    5.17,
+    5.18
    ],
    [
     "IPCA",
     2027,
-    4.76,
-    5.12,
-    5.19
+    4.9,
+    5.19,
+    5.32
    ],
    [
     "IPCA",
     2028,
     4,
     4,
-    4
+    4.02
    ],
    [
     "PIB",
     2026,
-    1.76,
+    1.75,
     1.7,
     1.7
    ],
    [
     "PIB",
     2027,
-    1.2,
-    1,
-    0.9
+    1.15,
+    0.9,
+    0.71
    ]
   ]
  },
  "relatorios": [
+  {
+   "titulo": "A Semana na Renda Fixa (30/11 a 04/12/2026) – XP Research",
+   "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/a-semana-na-renda-fixa-30-11-26-a-04-12-26/"
+  },
   {
    "titulo": "Relatórios de Renda Fixa – XP Research",
    "url": "https://conteudos.xpi.com.br/renda-fixa/"
@@ -166,5 +170,5 @@
    "url": "https://www.anbima.com.br/informacoes/est-termo/CZ.asp"
   }
  ],
- "fontes": "ANBIMA (ETTJ de 04/12/2026), Banco Central – Boletim Focus (30/11/2026), IBGE (PIB do 3º trimestre/2026)."
+ "fontes": "ANBIMA (ETTJ de 04/12/2026), Banco Central – Boletim Focus (07/12/2026), IBGE (PIB do 3º trimestre/2026)."
 }
