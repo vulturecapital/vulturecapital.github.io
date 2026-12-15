@@ -1,110 +1,103 @@
 {
- "semana": "30/11 a 04/12/2026",
- "atualizado_em": "2026-12-07T12:37:17.000Z",
+ "semana": "07/12 a 11/12/2026",
+ "atualizado_em": "2026-12-15T00:01:59.000Z",
  "indicadores": [
   {
    "rotulo": "Selic",
    "valor": "13,75%",
-   "detalhe": "Próxima reunião do Copom: 8 e 9/12/2026",
+   "detalhe": "Mantida pelo Copom em 09/12/2026",
    "variacao": "estável",
    "direcao": "="
   },
   {
    "rotulo": "Taxa prefixada 3 anos",
-   "valor": "14,18%",
+   "valor": "14,07%",
    "detalhe": "ANBIMA – 756 dias úteis",
-   "variacao": "+0,26 p.p. na semana",
-   "direcao": "up"
+   "variacao": "-0,11 p.p. na semana",
+   "direcao": "down"
   },
   {
    "rotulo": "Juro real 3 anos",
-   "valor": "IPCA + 7,48%",
+   "valor": "IPCA + 7,46%",
    "detalhe": "ANBIMA – 756 dias úteis",
-   "variacao": "+0,05 p.p. na semana",
-   "direcao": "up"
+   "variacao": "-0,02 p.p. na semana",
+   "direcao": "down"
   },
   {
    "rotulo": "Inflação implícita 3 anos",
-   "valor": "6,23%",
+   "valor": "6,15%",
    "detalhe": "ANBIMA – 756 dias úteis",
-   "variacao": "+0,19 p.p. na semana",
-   "direcao": "up"
+   "variacao": "-0,08 p.p. na semana",
+   "direcao": "down"
   },
   {
-   "rotulo": "PIB do 3º trimestre",
-   "valor": "-0,4%",
-   "detalhe": "IBGE – variação ante o 2º trimestre",
+   "rotulo": "IPCA de novembro",
+   "valor": "0,36%",
+   "detalhe": "IBGE – variação mensal",
    "variacao": "",
    "direcao": "="
   },
   {
    "rotulo": "IPCA 2027 (Focus)",
    "valor": "5,32%",
-   "detalhe": "Mediana de 07/12; era 5,19% uma semana antes",
-   "variacao": "+0,13 p.p.",
-   "direcao": "up"
+   "detalhe": "Mediana de 14/12; igual à semana anterior",
+   "variacao": "estável",
+   "direcao": "="
   }
  ],
  "curva": {
-  "data": "04/12/2026",
+  "data": "11/12/2026",
   "prazos": [
    "1 ano",
    "2 anos",
    "3 anos",
    "4 anos",
    "5 anos",
-   "10 anos"
+   "9,5 anos"
   ],
   "linhas": [
    [
     "Prefixada",
     [
-     13.67,
-     13.9,
-     14.18,
-     14.4,
-     14.56,
-     14.69
+     13.61,
+     13.81,
+     14.07,
+     14.28,
+     14.44,
+     14.62
     ]
    ],
    [
     "Juro real (IPCA+)",
     [
-     5.84,
-     7.18,
-     7.48,
-     7.55,
-     7.54,
-     7.41
+     5.7,
+     7.09,
+     7.46,
+     7.56,
+     7.57,
+     7.42
     ]
    ],
    [
     "Inflação implícita",
     [
-     7.39,
-     6.28,
-     6.23,
-     6.37,
-     6.52,
-     6.77
+     7.48,
+     6.27,
+     6.15,
+     6.25,
+     6.39,
+     6.7
     ]
    ]
   ]
  },
  "focus": {
-  "data": "07/12/2026",
+  "data": "14/12/2026",
   "linhas": [
    [
     "Selic",
-    2026,
-    13.75,
-    13.75,
-    13.75
-   ],
-   [
-    "Selic",
     2027,
-    12.5,
+    12.75,
     13,
     13
    ],
@@ -112,50 +105,61 @@
     "Selic",
     2028,
     11,
-    11.25,
+    11,
     11
+   ],
+   [
+    "Selic",
+    2029,
+    10.5,
+    10.5,
+    10.5
    ],
    [
     "IPCA",
     2026,
-    5.22,
-    5.17,
-    5.18
+    5.11,
+    5.18,
+    5.2
    ],
    [
     "IPCA",
     2027,
-    4.9,
-    5.19,
+    5,
+    5.32,
     5.32
    ],
    [
     "IPCA",
     2028,
     4,
-    4,
+    4.02,
     4.02
    ],
    [
     "PIB",
     2026,
-    1.75,
+    1.72,
     1.7,
     1.7
    ],
    [
     "PIB",
     2027,
-    1.15,
-    0.9,
-    0.71
+    1.02,
+    0.71,
+    0.7
    ]
   ]
  },
  "relatorios": [
   {
-   "titulo": "A Semana na Renda Fixa (30/11 a 04/12/2026) – XP Research",
-   "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/a-semana-na-renda-fixa-30-11-26-a-04-12-26/"
+   "titulo": "A Semana na Renda Fixa (07/12 a 11/12/2026) – XP Research",
+   "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/a-semana-na-renda-fixa-07-12-26-a-11-12-26/"
+  },
+  {
+   "titulo": "Renda fixa: o que muda com a nova tributação? – XP Research",
+   "url": "https://conteudos.xpi.com.br/renda-fixa/relatorios/renda-fixa-o-que-muda-com-a-nova-tributacao/"
   },
   {
    "titulo": "Relatórios de Renda Fixa – XP Research",
@@ -170,5 +174,5 @@
    "url": "https://www.anbima.com.br/informacoes/est-termo/CZ.asp"
   }
  ],
- "fontes": "ANBIMA (ETTJ de 04/12/2026), Banco Central – Boletim Focus (07/12/2026), IBGE (PIB do 3º trimestre/2026)."
+ "fontes": "ANBIMA (ETTJ de 11/12/2026), Banco Central – Boletim Focus (14/12/2026), IBGE (IPCA de novembro/2026)."
 }
